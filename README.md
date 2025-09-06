@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hi, I’m Benjamin Enekhai
 
-<!--
-**ozibeneks/ozibeneks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Google Data Analytics Certificate Graduate
+📊 Aspiring Data Analyst passionate about turning data into actionable insights
 
-Here are some ideas to get you started:
+🔧 Skills & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Languages & Analysis: SQL | R | Python | Excel
+
+Visualization: Tableau | R (ggplot2) |
+
+Data Workflow: Data cleaning | Exploratory data analysis (EDA) | Reporting & storytelling
+
+📂 Featured Projects
+
+🐧 Penguins Data Exploration
+ – Exploratory analysis using R and ggplot2
+
+💎 Diamonds Dataset Dashboard
+ – Interactive Tableau dashboard for diamond pricing trends
+
+🌱 Currently Learning
+
+Advanced SQL for analytics
+
+Interactive dashboards (Tableau & Power BI)
+
+
+🤝 Let’s Connect
+
+[LinkedIn](https://www.linkedin.com/in/benjamin-enekhai/)
+
+[Kaggle](https://www.kaggle.com/benjaminenekhai)
+
+[Tableau Public](https://public.tableau.com/app/profile/benjamin.enekhai/vizzes)
